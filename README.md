@@ -1,7 +1,7 @@
 ## Education
 
 - **M.S. in Mathematical Statistics**, Korea University (Sep. 2025–Feb. 2027)
-- **B.S. in Statistics and Mathematics**, Korea University (Mar. 2019–Aug. 2025)
+- **Bachelor of Economics in Statistics and B.S. in Mathematics**, Korea University (Mar. 2019–Aug. 2025)
 
 ## Selected Projects
 

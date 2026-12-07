@@ -3,6 +3,11 @@
 - **M.S. in Mathematical Statistics**, Korea University (Sep. 2025–Feb. 2027)
 - **Bachelor of Economics in Statistics and B.S. in Mathematics**, Korea University (Mar. 2019–Aug. 2025)
 
+## Research Experience
+
+**[Sparse Sufficient Dimension Reduction for Block-Missing Multimodal Data](https://github.com/yeopgee/sparse-sdr-block-missing)** · [arXiv preprint](https://arxiv.org/html/2611.38670v1)  
+- Designed a sparse sufficient dimension-reduction framework for block-missing multimodal data supporting SIR, SAVE, and PHD by adapting separate shrinkage of within- and cross-modality covariances and developing a tuning criterion based on held-out prediction error using projected covariates.
+
 ## Selected Projects
 
 The following projects were completed through **KUBIG** (Korea University Data Science & AI Society).  
@@ -27,8 +32,3 @@ Each link leads to a repository containing my contributions and a link to the te
 
 - **Team:** Explored models for identifying fraudulent real estate listings from tabular data.
 - **My contribution:** Conducted exploratory data analysis, engineered features, and tuned an XGBoost classifier.
-
-## Research Experience
-
-**[Sparse Sufficient Dimension Reduction for Block-Missing Multimodal Data](https://github.com/yeopgee/sparse-sdr-block-missing)** · [arXiv preprint](https://arxiv.org/html/2611.38670v1)  
-- Designed a sparse sufficient dimension-reduction framework for block-missing multimodal data supporting SIR, SAVE, and PHD by adapting separate shrinkage of within- and cross-modality covariances and developing a tuning criterion based on held-out prediction error using projected covariates.

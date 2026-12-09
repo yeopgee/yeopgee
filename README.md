@@ -7,7 +7,7 @@
 
 **[Sparse Sufficient Dimension Reduction for Block-Missing Multimodal Data](https://github.com/yeopgee/sparse-sdr-block-missing)** · [arXiv preprint](https://arxiv.org/html/2611.38670v1)  
 - Designed a sparse sufficient dimension-reduction framework supporting multiple dimension-reduction methods for block-missing multimodal data, by applying separate shrinkage to construct method-specific matrices and integrating them with a common sparse solver.
-- Developed a tuning criterion based on held-out prediction error using projected covariates. The proposed method achieved better recovery of the central subspace and selected more relevant variables than competing methods, and was applied to multimodal clinical data from ADNI.
+- Developed a tuning criterion based on held-out prediction error using projected covariates. 
 
 ## Selected Projects
 

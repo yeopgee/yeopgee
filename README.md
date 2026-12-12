@@ -5,7 +5,7 @@
 
 ## Research Experience
 
-**[Sparse Sufficient Dimension Reduction for Block-Missing Multimodal Data](https://github.com/yeopgee/sparse-sdr-block-missing)** · [arXiv preprint](https://arxiv.org/html/2611.38670v1) (being revised for submission)
+**[Sparse Sufficient Dimension Reduction for Block-Missing Multimodal Data](https://github.com/yeopgee/sparse-sdr-block-missing)** · [arXiv preprint](https://arxiv.org/html/2611.38670v1) (under revision for submission)
 
 - Designed a sparse sufficient dimension-reduction framework supporting multiple dimension-reduction methods for block-missing multimodal data by applying separate shrinkage to construct method-specific matrices and integrating them with a common sparse solver.
 - As I plan to submit this work, I am revising this preprint to improve the construction of method-specific kernels under block missingness beyond covariance shrinkage alone.
